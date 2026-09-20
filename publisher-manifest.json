@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "102f2177cd746eb9a6ec948f",
+  "owner": "jichangl1",
+  "repo": "page-ab76aa8083338f3408fa73e2",
+  "title": "买节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ab76aa8083338f3408fa73e2",
+      "a": "买节点",
+      "b": "稳定全球clash加速器",
+      "entity": "买节点",
+      "brand": "买节点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5c51bb293488cf7587f3a436d4cba366fcf6adaacbdb2f50001270da7f7ebe76",
+      "content": {
+        "primary_entity": "买节点",
+        "keyword1": "买节点",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，再导入订阅完成配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐导入订阅，按客户端文档完成配置即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置订阅",
+          "AI_DESCRIPTION": "，围绕设备数量、流量需求与订阅周期展开，帮助用户理解买节点时如何对比基础版、旗舰版与团队版，再结合客户端导入订阅。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备在线数量和订阅周期三个角度安排使用。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，适合单人轻量使用；旗舰版 300GB、团队版 1000GB，流量按需升级。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，多设备家庭或小组按终端数量选择。",
+          "AI_FEATURE_TEXT_3": "月付适合短期体验，年付方案价格更低，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按月付或年付",
+          "AI_GUIDE_INTRO": "选择服务、确认设备适配、导入订阅三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "买节点时先明确设备数量与每月流量需求，再对比基础版、旗舰版与团队版的在线设备数、节点线路和订阅周期，选定后按客户端文档导入订阅。",
+          "AI_HERO_SUBTITLE": "选套餐看设备与流量",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "月付年付灵活切换",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，按流量与设备数量对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线的设备数量以及使用周期，从基础版、旗舰版、团队版中选定一档套餐。",
+          "AI_STEP_TEXT_2": "核对手机、电脑或路由等设备的系统版本，确认所选客户端支持当前系统后再继续。",
+          "AI_STEP_TEXT_3": "按照所选客户端的文档导入订阅地址，保存配置后连接节点使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "选对套餐再导入订阅",
+          "AI_FAQ_ANSWER_1": "在客户端内新建订阅，粘贴服务商提供的订阅链接，更新节点列表即可使用。不同客户端入口略有差异，参考对应客户端的配置说明。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。多设备同时在线会占用连接数，建议按常用设备数量挑选套餐。",
+          "AI_FAQ_ANSWER_3": "月付按标价结算，年付更划算，基础版按年付仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用推荐年付。",
+          "AI_FAQ_ANSWER_4": "基础版为普通线路节点池，旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点。对延迟敏感可选旗舰版或团队版。",
+          "AI_FAQ_ANSWER_5": "流量按月重置，超出当月额度后可等待下月重置或升级到更高档套餐。团队版每月 1000GB，适合多人共用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "买节点后怎么导入订阅？",
+          "AI_FAQ_QUESTION_2": "一个套餐能同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "普通线路和 IPLC 专线差在哪里？",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "beowpi.cn",
+    "host": "beowpi.cn"
+  },
+  "file_hashes": {
+    "index.html": "295b55d117a452b0cc4307aa6b09d20f74fbc3b27b5d7939f7f26fd4b2e3fba6",
+    "sitemap.xml": "238528ca6b72545c12cc96316a1c4857d6ac4a0e2400c982d5a8ec0221b80630",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "49a3ad4e9efd1b1591bc20a5bb35bc0e29130fb3b0f37630da16f2a60e29c7fe",
+    "robots.txt": "77b3e5b63967cb428c95446d1ef32d4a5f6093a98a4af7fe852c4b51aba4c1d3",
+    "eaeecc8aea2645bd0825c0bd42f22c50.txt": "fa6a4905f4b572c0a8b83a559e84b0f71df81d5c935c396db155fdb4019bf49e"
+  },
+  "revision": "60a04c93b7c046de68556f2770bb29a83fec7948d5020fbffde48539acbd29a7"
+}
